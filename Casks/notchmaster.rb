@@ -1,8 +1,8 @@
 # Homebrew cask for NotchMaster. Scripts/release.sh fills in the version and checksum and writes
 # dist/notchmaster.rb; commit that file to the tap repo as Casks/notchmaster.rb.
 cask "notchmaster" do
-  version "0.9.2"
-  sha256 "72dbbe5c6544380b7c82e9b5ecd76cf019ee9d6097af350a6373b310750826da"
+  version "0.9.3"
+  sha256 "1e404ee3af614a0f92ff4daa2ab8b24bf7cddc28eeae6ac263d5a5cc0e8f0372"
 
   url "https://github.com/DevNovium/notchmaster-releases/releases/download/v#{version}/NotchMaster-#{version}.dmg"
   name "NotchMaster"
